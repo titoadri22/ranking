@@ -1808,8 +1808,7 @@
             "pos": "2º",
             "points": 250
           }
-        ],
-        "prevPoints": 1210
+        ]
       },
       {
         "name": "Javier Castillo",
@@ -1847,8 +1846,7 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 950
+        ]
       },
       {
         "name": "Adrian Revert",
@@ -1899,8 +1897,7 @@
             "pos": "1º",
             "points": 300
           }
-        ],
-        "prevPoints": 1180
+        ]
       },
       {
         "name": "Pablo Sanchis Tatay",
@@ -1944,8 +1941,7 @@
             "pos": "3º",
             "points": 200
           }
-        ],
-        "prevPoints": 1170
+        ]
       },
       {
         "name": "Jamie Williams",
@@ -1982,8 +1978,7 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 890
+        ]
       },
       {
         "name": "Alex Boni",
@@ -2009,8 +2004,7 @@
             "pos": "1º",
             "points": 300
           }
-        ],
-        "prevPoints": 550
+        ]
       },
       {
         "name": "Santiago Ramos",
@@ -2047,8 +2041,7 @@
             "pos": "2º",
             "points": 250
           }
-        ],
-        "prevPoints": 1000
+        ]
       },
       {
         "name": "Guillermo Mongé",
@@ -2091,8 +2084,7 @@
             "pos": "8º",
             "points": 60
           }
-        ],
-        "prevPoints": 545
+        ]
       },
       {
         "name": "Toni Molina Vera",
@@ -2142,8 +2134,7 @@
             "pos": "10º",
             "points": 50
           }
-        ],
-        "prevPoints": 385
+        ]
       },
       {
         "name": "Ernesto Revert",
@@ -2183,8 +2174,7 @@
             "pos": "4º",
             "points": 170
           }
-        ],
-        "prevPoints": 720
+        ]
       },
       {
         "name": "Telmo Ildefonso",
@@ -2227,8 +2217,7 @@
             "pos": "5º",
             "points": 120
           }
-        ],
-        "prevPoints": 570
+        ]
       },
       {
         "name": "Pablo de Grado",
@@ -2259,8 +2248,7 @@
             "pos": "10º",
             "points": 50
           }
-        ],
-        "prevPoints": 370
+        ]
       },
       {
         "name": "Alejandro Sanchez Sabido",
@@ -2279,8 +2267,7 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 130
+        ]
       },
       {
         "name": "Pablo Quintana Estevez",
@@ -2293,8 +2280,7 @@
             "pos": "1º",
             "points": 300
           }
-        ],
-        "prevPoints": 300
+        ]
       },
       {
         "name": "Paco Miró",
@@ -2313,8 +2299,7 @@
             "pos": "11º",
             "points": 45
           }
-        ],
-        "prevPoints": 175
+        ]
       },
       {
         "name": "Rubén Avendaño",
@@ -2351,8 +2336,7 @@
             "pos": "11º",
             "points": 45
           }
-        ],
-        "prevPoints": 225
+        ]
       },
       {
         "name": "Jacobo Montava",
@@ -2365,8 +2349,7 @@
             "pos": "11º",
             "points": 45
           }
-        ],
-        "prevPoints": 45
+        ]
       },
       {
         "name": "Victor Rodríguez",
@@ -2380,15 +2363,13 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 70
+        ]
       },
       {
         "name": "Rafa Rodriguez",
         "points": 0,
         "club": "Cuenca Squash Club",
-        "realHistory": [],
-        "prevPoints": 0
+        "realHistory": []
       },
       {
         "name": "Angel Giron Descalzo",
@@ -2407,8 +2388,7 @@
             "pos": "6º",
             "points": 100
           }
-        ],
-        "prevPoints": 100
+        ]
       },
       {
         "name": "Andrey Sergienko",
@@ -2439,8 +2419,7 @@
             "pos": "9º",
             "points": 55
           }
-        ],
-        "prevPoints": 230
+        ]
       },
       {
         "name": "Carlos Jimenez",
@@ -2454,8 +2433,7 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 70
+        ]
       },
       {
         "name": "Vicente Cubells Cuesta",
@@ -2468,8 +2446,7 @@
             "pos": "15º",
             "points": 50
           }
-        ],
-        "prevPoints": 0
+        ]
       },
       {
         "name": "Carlos Villaplana Velasco",
@@ -2494,8 +2471,7 @@
             "pos": "6º",
             "points": 100
           }
-        ],
-        "prevPoints": 150
+        ]
       },
       {
         "name": "Alex Garbi",
@@ -2508,8 +2484,7 @@
             "pos": "12º",
             "points": 40
           }
-        ],
-        "prevPoints": 40
+        ]
       },
       {
         "name": "Daniel Sanchez Pearson",
@@ -2523,15 +2498,13 @@
             "pos": "13º",
             "points": 35
           }
-        ],
-        "prevPoints": 35
+        ]
       },
       {
         "name": "Daniel Tarazona Cebollada",
         "points": 0,
         "club": "-",
-        "realHistory": [],
-        "prevPoints": 240
+        "realHistory": []
       }
     ],
     "catFem": [
@@ -2565,8 +2538,7 @@
             "pos": "3º",
             "points": 200
           }
-        ],
-        "prevPoints": 1450
+        ]
       },
       {
         "name": "Alicia Ferrer Sáez",
@@ -2597,15 +2569,13 @@
             "pos": "4º",
             "points": 170
           }
-        ],
-        "prevPoints": 960
+        ]
       },
       {
         "name": "Chantal Pitarch",
         "points": 0,
         "club": "-",
-        "realHistory": [],
-        "prevPoints": 600
+        "realHistory": []
       },
       {
         "name": "Thais Miralles",
@@ -2618,8 +2588,7 @@
             "pos": "2º",
             "points": 250
           }
-        ],
-        "prevPoints": 650
+        ]
       },
       {
         "name": "Linda Svilane",
@@ -2638,8 +2607,7 @@
             "pos": "1º",
             "points": 300
           }
-        ],
-        "prevPoints": 600
+        ]
       },
       {
         "name": "Joanne Smalley",
@@ -2652,8 +2620,7 @@
             "pos": "1º",
             "points": 300
           }
-        ],
-        "prevPoints": 300
+        ]
       },
       {
         "name": "Paula Company Anchel",
@@ -2672,8 +2639,7 @@
             "pos": "5º",
             "points": 120
           }
-        ],
-        "prevPoints": 120
+        ]
       },
       {
         "name": "Anna Baietan",
@@ -2686,8 +2652,7 @@
             "pos": "2º",
             "points": 250
           }
-        ],
-        "prevPoints": 250
+        ]
       },
       {
         "name": "IRUNE CLEMENTE RODRIGUEZ",
@@ -2700,8 +2665,7 @@
             "pos": "3º",
             "points": 200
           }
-        ],
-        "prevPoints": 200
+        ]
       },
       {
         "name": "Raquel Medina",
@@ -2714,8 +2678,7 @@
             "pos": "4º",
             "points": 170
           }
-        ],
-        "prevPoints": 170
+        ]
       },
       {
         "name": "Paloma Garcia",
@@ -2728,8 +2691,7 @@
             "pos": "4º",
             "points": 170
           }
-        ],
-        "prevPoints": 170
+        ]
       },
       {
         "name": "Daniela Subiabre",
@@ -2742,15 +2704,13 @@
             "pos": "4º",
             "points": 170
           }
-        ],
-        "prevPoints": 170
+        ]
       },
       {
         "name": "Marta Garrido Blanco",
         "points": 0,
         "club": "-",
-        "realHistory": [],
-        "prevPoints": 0
+        "realHistory": []
       },
       {
         "name": "Lara Kalaji",
@@ -2762,8 +2722,7 @@
             "pos": "2º",
             "points": 500
           }
-        ],
-        "prevPoints": 0
+        ]
       }
     ],
     "cat2": [
@@ -2802,8 +2761,7 @@
             "pos": "5º",
             "points": 90
           }
-        ],
-        "prevPoints": 640
+        ]
       },
       {
         "name": "Carlos Vicent",
@@ -2840,8 +2798,7 @@
             "pos": "3º",
             "points": 100
           }
-        ],
-        "prevPoints": 680
+        ]
       },
       {
         "name": "Antonio Cuixeres De la Fuente",
@@ -2867,8 +2824,7 @@
             "pos": "2º",
             "points": 150
           }
-        ],
-        "prevPoints": 750
+        ]
       },
       {
         "name": "Jose Latorre",
@@ -2893,8 +2849,7 @@
             "pos": "2º",
             "points": 300
           }
-        ],
-        "prevPoints": 560
+        ]
       },
       {
         "name": "Esteban Villalba Layunta",
@@ -2925,8 +2880,7 @@
             "pos": "1º",
             "points": 200
           }
-        ],
-        "prevPoints": 560
+        ]
       },
       {
         "name": "Julio Latorre",
@@ -2969,8 +2923,7 @@
             "pos": "11º",
             "points": 45
           }
-        ],
-        "prevPoints": 485
+        ]
       },
       {
         "name": "Tino Ferrandis",
@@ -2995,8 +2948,7 @@
             "pos": "8º",
             "points": 130
           }
-        ],
-        "prevPoints": 320
+        ]
       },
       {
         "name": "David Chelly",
@@ -3033,8 +2985,7 @@
             "pos": "15º",
             "points": 25
           }
-        ],
-        "prevPoints": 250
+        ]
       },
       {
         "name": "Toni Molina Rochina",
@@ -3071,8 +3022,7 @@
             "pos": "13º",
             "points": 35
           }
-        ],
-        "prevPoints": 300
+        ]
       },
       {
         "name": "Inda Terol",
@@ -3097,8 +3047,7 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 310
+        ]
       },
       {
         "name": "Ricardo Belda",
@@ -3117,8 +3066,7 @@
             "pos": "10º",
             "points": 50
           }
-        ],
-        "prevPoints": 50
+        ]
       },
       {
         "name": "Javi Hernández Gil",
@@ -3149,8 +3097,7 @@
             "pos": "5º",
             "points": 90
           }
-        ],
-        "prevPoints": 280
+        ]
       },
       {
         "name": "Manolo Candalija Belmonte",
@@ -3175,8 +3122,7 @@
             "pos": "6º",
             "points": 85
           }
-        ],
-        "prevPoints": 290
+        ]
       },
       {
         "name": "Victor Ferrero",
@@ -3207,8 +3153,7 @@
             "pos": "16º",
             "points": 20
           }
-        ],
-        "prevPoints": 185
+        ]
       },
       {
         "name": "Alvaro Garcia",
@@ -3257,8 +3202,7 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 310
+        ]
       },
       {
         "name": "Pablo Aranda Navarro",
@@ -3289,8 +3233,7 @@
             "pos": "12º",
             "points": 40
           }
-        ],
-        "prevPoints": 275
+        ]
       },
       {
         "name": "Miguel Guerrero Moliner",
@@ -3315,8 +3258,7 @@
             "pos": "8º",
             "points": 60
           }
-        ],
-        "prevPoints": 215
+        ]
       },
       {
         "name": "Javier Martos Martínez",
@@ -3347,8 +3289,7 @@
             "pos": "7º",
             "points": 140
           }
-        ],
-        "prevPoints": 200
+        ]
       },
       {
         "name": "Juan Carlos Sanchez Serrano",
@@ -3368,8 +3309,7 @@
             "pos": "7º",
             "points": 140
           }
-        ],
-        "prevPoints": 195
+        ]
       },
       {
         "name": "Eduardo Kuhnel",
@@ -3418,8 +3358,7 @@
             "pos": "8º",
             "points": 60
           }
-        ],
-        "prevPoints": 310
+        ]
       },
       {
         "name": "Félix Sánchez Caparrós",
@@ -3445,8 +3384,7 @@
             "pos": "5º",
             "points": 90
           }
-        ],
-        "prevPoints": 220
+        ]
       },
       {
         "name": "Lorenzo Sanchez Martinez",
@@ -3477,8 +3415,7 @@
             "pos": "3º",
             "points": 100
           }
-        ],
-        "prevPoints": 255
+        ]
       },
       {
         "name": "Jose Bay",
@@ -3497,8 +3434,7 @@
             "pos": "10º",
             "points": 50
           }
-        ],
-        "prevPoints": 200
+        ]
       },
       {
         "name": "Jānis Melderis",
@@ -3517,8 +3453,7 @@
             "pos": "3º",
             "points": 100
           }
-        ],
-        "prevPoints": 140
+        ]
       },
       {
         "name": "Sascha Lichtenstein",
@@ -3531,8 +3466,7 @@
             "pos": "9º",
             "points": 55
           }
-        ],
-        "prevPoints": 55
+        ]
       },
       {
         "name": "Lorenzo Santonja",
@@ -3545,8 +3479,7 @@
             "pos": "9º",
             "points": 110
           }
-        ],
-        "prevPoints": 110
+        ]
       },
       {
         "name": "Vicent Gosàlvez Botella",
@@ -3559,8 +3492,7 @@
             "pos": "3º",
             "points": 100
           }
-        ],
-        "prevPoints": 100
+        ]
       },
       {
         "name": "Nacho Aguayo Pozo",
@@ -3573,8 +3505,7 @@
             "pos": "11º",
             "points": 90
           }
-        ],
-        "prevPoints": 90
+        ]
       },
       {
         "name": "Federico Pérez Galindo",
@@ -3587,8 +3518,7 @@
             "pos": "12º",
             "points": 80
           }
-        ],
-        "prevPoints": 80
+        ]
       },
       {
         "name": "QUIQUE COLOMINA DAROCA",
@@ -3601,8 +3531,7 @@
             "pos": "13º",
             "points": 70
           }
-        ],
-        "prevPoints": 70
+        ]
       },
       {
         "name": "Marko Baietan",
@@ -3615,8 +3544,7 @@
             "pos": "8º",
             "points": 60
           }
-        ],
-        "prevPoints": 60
+        ]
       },
       {
         "name": "Victor Perez Boronat",
@@ -3629,8 +3557,7 @@
             "pos": "8º",
             "points": 60
           }
-        ],
-        "prevPoints": 60
+        ]
       },
       {
         "name": "JAVIER ESCOBAR",
@@ -3643,8 +3570,7 @@
             "pos": "14º",
             "points": 60
           }
-        ],
-        "prevPoints": 60
+        ]
       },
       {
         "name": "Luis Miguel Alba Jimenez",
@@ -3664,8 +3590,7 @@
             "pos": "9º",
             "points": 55
           }
-        ],
-        "prevPoints": 55
+        ]
       },
       {
         "name": "José Manuel López Doval",
@@ -3690,8 +3615,7 @@
             "pos": "18º",
             "points": 10
           }
-        ],
-        "prevPoints": 55
+        ]
       },
       {
         "name": "Dani Soriano",
@@ -3716,15 +3640,13 @@
             "pos": "19º",
             "points": 10
           }
-        ],
-        "prevPoints": 55
+        ]
       },
       {
         "name": "Chantal Pitarch",
         "points": 0,
         "club": "-",
-        "realHistory": [],
-        "prevPoints": 0
+        "realHistory": []
       },
       {
         "name": "Jose Leon",
@@ -3737,8 +3659,7 @@
             "pos": "13º",
             "points": 35
           }
-        ],
-        "prevPoints": 55
+        ]
       },
       {
         "name": "Sergio García Bernardo",
@@ -3751,8 +3672,7 @@
             "pos": "10º",
             "points": 50
           }
-        ],
-        "prevPoints": 70
+        ]
       },
       {
         "name": "JORGE QUILES",
@@ -3765,8 +3685,7 @@
             "pos": "15º",
             "points": 50
           }
-        ],
-        "prevPoints": 50
+        ]
       },
       {
         "name": "Eduardo Francisco Kuehnel Pinto",
@@ -3797,8 +3716,7 @@
             "pos": "10º",
             "points": 100
           }
-        ],
-        "prevPoints": 150
+        ]
       },
       {
         "name": "Manuel Fernández de la Parra",
@@ -3811,8 +3729,7 @@
             "pos": "11º",
             "points": 45
           }
-        ],
-        "prevPoints": 45
+        ]
       },
       {
         "name": "Raul Pascual",
@@ -3825,8 +3742,7 @@
             "pos": "12º",
             "points": 40
           }
-        ],
-        "prevPoints": 40
+        ]
       },
       {
         "name": "David Calvo",
@@ -3839,15 +3755,13 @@
             "pos": "12º",
             "points": 40
           }
-        ],
-        "prevPoints": 40
+        ]
       },
       {
         "name": "Jesús Pérez",
         "points": 0,
         "club": "Club d'Esquaix l'Alcúdia",
-        "realHistory": [],
-        "prevPoints": 0
+        "realHistory": []
       },
       {
         "name": "Marco Bozzano",
@@ -3860,8 +3774,7 @@
             "pos": "5º",
             "points": 30
           }
-        ],
-        "prevPoints": 30
+        ]
       },
       {
         "name": "Pep Vicent",
@@ -3874,22 +3787,19 @@
             "pos": "14º",
             "points": 30
           }
-        ],
-        "prevPoints": 30
+        ]
       },
       {
         "name": "Fernando Aguilar",
         "points": 0,
         "club": "-",
-        "realHistory": [],
-        "prevPoints": 0
+        "realHistory": []
       },
       {
         "name": "Ivan Tudela",
         "points": 0,
         "club": "-",
-        "realHistory": [],
-        "prevPoints": 0
+        "realHistory": []
       },
       {
         "name": "Julio García",
@@ -3902,8 +3812,7 @@
             "pos": "15º",
             "points": 25
           }
-        ],
-        "prevPoints": 25
+        ]
       },
       {
         "name": "Cicero Cavati",
@@ -3916,8 +3825,7 @@
             "pos": "15º",
             "points": 25
           }
-        ],
-        "prevPoints": 25
+        ]
       },
       {
         "name": "Rafa Latorre",
@@ -3930,8 +3838,7 @@
             "pos": "16º",
             "points": 20
           }
-        ],
-        "prevPoints": 20
+        ]
       },
       {
         "name": "Carlos Zafra Pastor",
@@ -3950,8 +3857,7 @@
             "pos": "17º",
             "points": 10
           }
-        ],
-        "prevPoints": 20
+        ]
       },
       {
         "name": "Kevin Magee",
@@ -3964,8 +3870,7 @@
             "pos": "19º",
             "points": 10
           }
-        ],
-        "prevPoints": 10
+        ]
       },
       {
         "name": "Gonzalo Requena",
@@ -3978,8 +3883,7 @@
             "pos": "23º",
             "points": 10
           }
-        ],
-        "prevPoints": 10
+        ]
       },
       {
         "name": "Aleksander Sanchez Kuznetsov",
@@ -3998,8 +3902,7 @@
             "pos": "24º",
             "points": 10
           }
-        ],
-        "prevPoints": 10
+        ]
       },
       {
         "name": "Edu Leiva",
@@ -4012,8 +3915,7 @@
             "pos": "18º",
             "points": 10
           }
-        ],
-        "prevPoints": 10
+        ]
       },
       {
         "name": "David Sanchis Lopez",
@@ -4026,8 +3928,7 @@
             "pos": "19º",
             "points": 10
           }
-        ],
-        "prevPoints": 10
+        ]
       },
       {
         "name": "Jesús Lamas Carreira",
@@ -4040,29 +3941,25 @@
             "pos": "20º",
             "points": 10
           }
-        ],
-        "prevPoints": 10
+        ]
       },
       {
         "name": "Oscar Montoya",
         "points": 0,
         "club": "Cuenca Squash Club",
-        "realHistory": [],
-        "prevPoints": 0
+        "realHistory": []
       },
       {
         "name": "Pepe Pérez",
         "points": 0,
         "club": "-",
-        "realHistory": [],
-        "prevPoints": 0
+        "realHistory": []
       },
       {
         "name": "Juan Hernández",
         "points": 0,
         "club": "-",
-        "realHistory": [],
-        "prevPoints": 0
+        "realHistory": []
       },
       {
         "name": "Luis Marin Ederra",
@@ -4075,8 +3972,7 @@
             "pos": "1º",
             "points": 200
           }
-        ],
-        "prevPoints": 200
+        ]
       },
       {
         "name": "Daniel Miralles",
@@ -4095,8 +3991,7 @@
             "pos": "4º",
             "points": 95
           }
-        ],
-        "prevPoints": 95
+        ]
       },
       {
         "name": "Nicolás Correa",
@@ -4115,8 +4010,7 @@
             "pos": "14º",
             "points": 30
           }
-        ],
-        "prevPoints": 30
+        ]
       },
       {
         "name": "Iván Gabriel Vergottini",
@@ -4128,8 +4022,7 @@
             "pos": "25º",
             "points": 20
           }
-        ],
-        "prevPoints": 0
+        ]
       },
       {
         "name": "Carlos Ruiz",
@@ -4141,8 +4034,7 @@
             "pos": "29º",
             "points": 20
           }
-        ],
-        "prevPoints": 0
+        ]
       },
       {
         "name": "Jose Guerrero Aznar",
@@ -4154,8 +4046,7 @@
             "pos": "33º",
             "points": 20
           }
-        ],
-        "prevPoints": 0
+        ]
       }
     ],
     "catJun": [
@@ -4200,8 +4091,7 @@
             "pos": "1º",
             "points": 200
           }
-        ],
-        "prevPoints": 1550
+        ]
       },
       {
         "name": "Aleksander Sanchez Kuznetsov",
@@ -4244,8 +4134,7 @@
             "pos": "4º",
             "points": 95
           }
-        ],
-        "prevPoints": 990
+        ]
       },
       {
         "name": "Eduardo Kuhnel",
@@ -4276,8 +4165,7 @@
             "pos": "3º",
             "points": 100
           }
-        ],
-        "prevPoints": 450
+        ]
       },
       {
         "name": "DANIEL RUIZ DELGADO",
@@ -4303,8 +4191,7 @@
             "pos": "2º",
             "points": 150
           }
-        ],
-        "prevPoints": 850
+        ]
       },
       {
         "name": "Quique Colomina Daroca",
@@ -4335,8 +4222,7 @@
             "pos": "6º",
             "points": 85
           }
-        ],
-        "prevPoints": 715
+        ]
       },
       {
         "name": "Victor Sanchez Kuznetsov",
@@ -4379,8 +4265,7 @@
             "pos": "5º",
             "points": 90
           }
-        ],
-        "prevPoints": 665
+        ]
       },
       {
         "name": "Pep Vicent",
@@ -4399,8 +4284,7 @@
             "pos": "5º",
             "points": 90
           }
-        ],
-        "prevPoints": 185
+        ]
       },
       {
         "name": "Nico Samper",
@@ -4419,8 +4303,7 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 155
+        ]
       },
       {
         "name": "Veronika Mazur",
@@ -4439,8 +4322,7 @@
             "pos": "6º",
             "points": 85
           }
-        ],
-        "prevPoints": 135
+        ]
       },
       {
         "name": "IRUNE CLEMENTE RODRIGUEZ",
@@ -4453,8 +4335,7 @@
             "pos": "5º",
             "points": 90
           }
-        ],
-        "prevPoints": 90
+        ]
       },
       {
         "name": "Matías Correa Subiabre",
@@ -4485,8 +4366,7 @@
             "pos": "8º",
             "points": 60
           }
-        ],
-        "prevPoints": 175
+        ]
       },
       {
         "name": "ÁLVARO SICILIA MARTINEZ",
@@ -4499,8 +4379,7 @@
             "pos": "6º",
             "points": 85
           }
-        ],
-        "prevPoints": 85
+        ]
       },
       {
         "name": "Nico Miró Lara",
@@ -4513,8 +4392,7 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 70
+        ]
       },
       {
         "name": "Miguel Payá",
@@ -4527,8 +4405,7 @@
             "pos": "8º",
             "points": 60
           }
-        ],
-        "prevPoints": 60
+        ]
       },
       {
         "name": "GERMAN GOMEZ",
@@ -4541,8 +4418,7 @@
             "pos": "8º",
             "points": 60
           }
-        ],
-        "prevPoints": 60
+        ]
       },
       {
         "name": "Thiago Albert",
@@ -4555,8 +4431,7 @@
             "pos": "9º",
             "points": 55
           }
-        ],
-        "prevPoints": 55
+        ]
       },
       {
         "name": "Guillem Marí",
@@ -4569,8 +4444,7 @@
             "pos": "9º",
             "points": 55
           }
-        ],
-        "prevPoints": 55
+        ]
       },
       {
         "name": "Lara Kalaji",
@@ -4589,8 +4463,7 @@
             "pos": "7º",
             "points": 70
           }
-        ],
-        "prevPoints": 70
+        ]
       }
     ]
   }
