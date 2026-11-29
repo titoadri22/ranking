@@ -1774,10 +1774,16 @@
     "cat1": [
       {
         "name": "Guillermo Pedernera",
-        "points": 1210,
+        "points": 910,
         "club": "Club Squash Valencia",
         "birthDate": "1985-03-22",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "6º",
+            "points": 200
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -1801,21 +1807,22 @@
             "event": "6ª Prueba Autonómica - Tenisquash",
             "pos": "2º",
             "points": 250
-          },
-          {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "2º",
-            "points": 500
           }
-        ]
+        ],
+        "prevPoints": 1210
       },
       {
         "name": "Javier Castillo",
-        "points": 950,
+        "points": 470,
         "club": "-",
         "birthDate": "1998-11-10",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "8º",
+            "points": 120
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
@@ -1835,27 +1842,28 @@
             "points": 100
           },
           {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "1º",
-            "points": 600
-          },
-          {
             "date": "30-31 Oct 2026",
             "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
             "pos": "7º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 950
       },
       {
         "name": "Adrian Revert",
-        "points": 1180,
+        "points": 1780,
         "club": "Club Squash Algemesí",
         "isTop10Spain": false,
         "nationalRank": 11,
         "realHistory": [
           {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "1º",
+            "points": 600
+          },
+          {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
             "pos": "6º",
@@ -1886,25 +1894,26 @@
             "points": 170
           },
           {
-            "date": "NORMATIVA",
-            "event": "<b>Nº 2 Directo:</b> Top 10 Ranking Nacional (RN 10)",
-            "pos": "-",
-            "points": "-"
-          },
-          {
             "date": "30-31 Oct 2026",
             "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
             "pos": "1º",
             "points": 300
           }
-        ]
+        ],
+        "prevPoints": 1180
       },
       {
         "name": "Pablo Sanchis Tatay",
-        "points": 1170,
+        "points": 1210,
         "club": "Club Squash Algemesí",
         "nationalRank": 40,
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "5º",
+            "points": 240
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -1924,12 +1933,6 @@
             "points": 200
           },
           {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "5º",
-            "points": 200
-          },
-          {
             "date": "29-30 May 2026",
             "event": "4ª Prueba Autonómica - K7 (Paterna)",
             "pos": "4º",
@@ -1941,13 +1944,20 @@
             "pos": "3º",
             "points": 200
           }
-        ]
+        ],
+        "prevPoints": 1170
       },
       {
         "name": "Jamie Williams",
-        "points": 890,
+        "points": 630,
         "club": "Club Squash Valencia",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "7º",
+            "points": 140
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -1971,21 +1981,22 @@
             "event": "6ª Prueba Autonómica - Tenisquash",
             "pos": "7º",
             "points": 70
-          },
-          {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "3º",
-            "points": 400
           }
-        ]
+        ],
+        "prevPoints": 890
       },
       {
         "name": "Alex Boni",
-        "points": 550,
+        "points": 1050,
         "club": "Club Squash Valencia",
         "nationalRank": 46,
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "2º",
+            "points": 500
+          },
           {
             "date": "27-28 Feb 2026",
             "event": "1ª Prueba Autonómica - Olympia (Alcoy)",
@@ -1998,13 +2009,20 @@
             "pos": "1º",
             "points": 300
           }
-        ]
+        ],
+        "prevPoints": 550
       },
       {
         "name": "Santiago Ramos",
-        "points": 1000,
+        "points": 1400,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "3º",
+            "points": 400
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -2029,13 +2047,20 @@
             "pos": "2º",
             "points": 250
           }
-        ]
+        ],
+        "prevPoints": 1000
       },
       {
         "name": "Guillermo Mongé",
-        "points": 545,
+        "points": 475,
         "club": "Club Squash Valencia",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "13º",
+            "points": 70
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -2061,25 +2086,26 @@
             "points": 55
           },
           {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "6º",
-            "points": 140
-          },
-          {
             "date": "30-31 Oct 2026",
             "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
             "pos": "8º",
             "points": 60
           }
-        ]
+        ],
+        "prevPoints": 545
       },
       {
         "name": "Toni Molina Vera",
-        "points": 385,
+        "points": 395,
         "club": "Club Squash Valencia",
         "nationalRank": 94,
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "11º",
+            "points": 90
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -2105,12 +2131,6 @@
             "points": 35
           },
           {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "9º",
-            "points": 80
-          },
-          {
             "date": "29-30 May 2026",
             "event": "4ª Prueba Autonómica - K7 (Paterna)",
             "pos": "9º",
@@ -2122,16 +2142,23 @@
             "pos": "10º",
             "points": 50
           }
-        ]
+        ],
+        "prevPoints": 385
       },
       {
         "name": "Ernesto Revert",
-        "points": 720,
+        "points": 1060,
         "club": "Åsane Squash Klubb",
         "birthDate": "1994-05-15",
         "isTop10Spain": true,
         "nationalRank": 10,
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "4º",
+            "points": 340
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -2146,7 +2173,7 @@
           },
           {
             "date": "NORMATIVA",
-            "event": "<b>Nº 1 Directo:</b> Top 10 Ranking Nacional (RN 8)",
+            "event": "<b>Nº 1 Directo:</b> Top 10 Ranking Nacional (RN 10)",
             "pos": "-",
             "points": "-"
           },
@@ -2156,13 +2183,20 @@
             "pos": "4º",
             "points": 170
           }
-        ]
+        ],
+        "prevPoints": 720
       },
       {
         "name": "Telmo Ildefonso",
-        "points": 570,
+        "points": 510,
         "club": "Club Squash Valencia",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "14º",
+            "points": 60
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -2182,12 +2216,6 @@
             "points": 120
           },
           {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "7º",
-            "points": 120
-          },
-          {
             "date": "29-30 May 2026",
             "event": "4ª Prueba Autonómica - K7 (Paterna)",
             "pos": "12º",
@@ -2199,11 +2227,12 @@
             "pos": "5º",
             "points": 120
           }
-        ]
+        ],
+        "prevPoints": 570
       },
       {
         "name": "Pablo de Grado",
-        "points": 370,
+        "points": 260,
         "club": "-",
         "realHistory": [
           {
@@ -2229,14 +2258,9 @@
             "event": "6ª Prueba Autonómica - Tenisquash",
             "pos": "10º",
             "points": 50
-          },
-          {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "8º",
-            "points": 110
           }
-        ]
+        ],
+        "prevPoints": 370
       },
       {
         "name": "Alejandro Sanchez Sabido",
@@ -2255,7 +2279,8 @@
             "pos": "7º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 130
       },
       {
         "name": "Pablo Quintana Estevez",
@@ -2268,7 +2293,8 @@
             "pos": "1º",
             "points": 300
           }
-        ]
+        ],
+        "prevPoints": 300
       },
       {
         "name": "Paco Miró",
@@ -2287,13 +2313,20 @@
             "pos": "11º",
             "points": 45
           }
-        ]
+        ],
+        "prevPoints": 175
       },
       {
         "name": "Rubén Avendaño",
-        "points": 165,
+        "points": 185,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "21º",
+            "points": 20
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
@@ -2318,7 +2351,8 @@
             "pos": "11º",
             "points": 45
           }
-        ]
+        ],
+        "prevPoints": 225
       },
       {
         "name": "Jacobo Montava",
@@ -2331,7 +2365,8 @@
             "pos": "11º",
             "points": 45
           }
-        ]
+        ],
+        "prevPoints": 45
       },
       {
         "name": "Victor Rodríguez",
@@ -2345,32 +2380,47 @@
             "pos": "7º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 70
       },
       {
         "name": "Rafa Rodriguez",
         "points": 0,
         "club": "Cuenca Squash Club",
-        "realHistory": []
+        "realHistory": [],
+        "prevPoints": 0
       },
       {
         "name": "Angel Giron Descalzo",
-        "points": 100,
+        "points": 210,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "9º",
+            "points": 110
+          },
           {
             "date": "27-28 Feb 2026",
             "event": "1ª Prueba Autonómica - Olympia (Alcoy)",
             "pos": "6º",
             "points": 100
           }
-        ]
+        ],
+        "prevPoints": 100
       },
       {
         "name": "Andrey Sergienko",
-        "points": 140,
+        "points": 160,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "19º",
+            "points": 20
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -2389,7 +2439,8 @@
             "pos": "9º",
             "points": 55
           }
-        ]
+        ],
+        "prevPoints": 230
       },
       {
         "name": "Carlos Jimenez",
@@ -2403,19 +2454,34 @@
             "pos": "7º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 70
       },
       {
         "name": "Vicente Cubells Cuesta",
-        "points": 0,
+        "points": 50,
         "club": "-",
-        "realHistory": []
+        "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "15º",
+            "points": 50
+          }
+        ],
+        "prevPoints": 0
       },
       {
         "name": "Carlos Villaplana Velasco",
-        "points": 150,
+        "points": 230,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "12º",
+            "points": 80
+          },
           {
             "date": "29-30 May 2026",
             "event": "4ª Prueba Autonómica - K7 (Paterna)",
@@ -2428,7 +2494,8 @@
             "pos": "6º",
             "points": 100
           }
-        ]
+        ],
+        "prevPoints": 150
       },
       {
         "name": "Alex Garbi",
@@ -2441,7 +2508,8 @@
             "pos": "12º",
             "points": 40
           }
-        ]
+        ],
+        "prevPoints": 40
       },
       {
         "name": "Daniel Sanchez Pearson",
@@ -2455,26 +2523,21 @@
             "pos": "13º",
             "points": 35
           }
-        ]
+        ],
+        "prevPoints": 35
       },
       {
         "name": "Daniel Tarazona Cebollada",
-        "points": 240,
+        "points": 0,
         "club": "-",
-        "realHistory": [
-          {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "4º",
-            "points": 240
-          }
-        ]
+        "realHistory": [],
+        "prevPoints": 240
       }
     ],
     "catFem": [
       {
         "name": "Daria Bogdanova",
-        "points": 1450,
+        "points": 950,
         "club": "-",
         "birthDate": "1999-01-20",
         "realHistory": [
@@ -2501,20 +2564,21 @@
             "event": "6ª Prueba Autonómica - Tenisquash",
             "pos": "3º",
             "points": 200
-          },
-          {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "2º",
-            "points": 500
           }
-        ]
+        ],
+        "prevPoints": 1450
       },
       {
         "name": "Alicia Ferrer Sáez",
-        "points": 960,
+        "points": 1220,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "1º",
+            "points": 600
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -2532,31 +2596,20 @@
             "event": "6ª Prueba Autonómica - Tenisquash",
             "pos": "4º",
             "points": 170
-          },
-          {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "4º",
-            "points": 340
           }
-        ]
+        ],
+        "prevPoints": 960
       },
       {
         "name": "Chantal Pitarch",
-        "points": 600,
+        "points": 0,
         "club": "-",
-        "realHistory": [
-          {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "1º",
-            "points": 600
-          }
-        ]
+        "realHistory": [],
+        "prevPoints": 600
       },
       {
         "name": "Thais Miralles",
-        "points": 650,
+        "points": 250,
         "club": "-",
         "realHistory": [
           {
@@ -2564,14 +2617,9 @@
             "event": "6ª Prueba Autonómica - Tenisquash",
             "pos": "2º",
             "points": 250
-          },
-          {
-            "date": "07-08 Nov 2025",
-            "event": "Campeonato Absoluto CV - U. Alicante",
-            "pos": "3º",
-            "points": 400
           }
-        ]
+        ],
+        "prevPoints": 650
       },
       {
         "name": "Linda Svilane",
@@ -2590,7 +2638,8 @@
             "pos": "1º",
             "points": 300
           }
-        ]
+        ],
+        "prevPoints": 600
       },
       {
         "name": "Joanne Smalley",
@@ -2603,20 +2652,28 @@
             "pos": "1º",
             "points": 300
           }
-        ]
+        ],
+        "prevPoints": 300
       },
       {
         "name": "Paula Company Anchel",
-        "points": 120,
+        "points": 520,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "3º",
+            "points": 400
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
             "pos": "5º",
             "points": 120
           }
-        ]
+        ],
+        "prevPoints": 120
       },
       {
         "name": "Anna Baietan",
@@ -2629,7 +2686,8 @@
             "pos": "2º",
             "points": 250
           }
-        ]
+        ],
+        "prevPoints": 250
       },
       {
         "name": "IRUNE CLEMENTE RODRIGUEZ",
@@ -2642,7 +2700,8 @@
             "pos": "3º",
             "points": 200
           }
-        ]
+        ],
+        "prevPoints": 200
       },
       {
         "name": "Raquel Medina",
@@ -2655,7 +2714,8 @@
             "pos": "4º",
             "points": 170
           }
-        ]
+        ],
+        "prevPoints": 170
       },
       {
         "name": "Paloma Garcia",
@@ -2668,7 +2728,8 @@
             "pos": "4º",
             "points": 170
           }
-        ]
+        ],
+        "prevPoints": 170
       },
       {
         "name": "Daniela Subiabre",
@@ -2681,13 +2742,28 @@
             "pos": "4º",
             "points": 170
           }
-        ]
+        ],
+        "prevPoints": 170
       },
       {
         "name": "Marta Garrido Blanco",
         "points": 0,
         "club": "-",
-        "realHistory": []
+        "realHistory": [],
+        "prevPoints": 0
+      },
+      {
+        "name": "Lara Kalaji",
+        "points": 500,
+        "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "2º",
+            "points": 500
+          }
+        ],
+        "prevPoints": 0
       }
     ],
     "cat2": [
@@ -2726,7 +2802,8 @@
             "pos": "5º",
             "points": 90
           }
-        ]
+        ],
+        "prevPoints": 640
       },
       {
         "name": "Carlos Vicent",
@@ -2763,7 +2840,8 @@
             "pos": "3º",
             "points": 100
           }
-        ]
+        ],
+        "prevPoints": 680
       },
       {
         "name": "Antonio Cuixeres De la Fuente",
@@ -2789,7 +2867,8 @@
             "pos": "2º",
             "points": 150
           }
-        ]
+        ],
+        "prevPoints": 750
       },
       {
         "name": "Jose Latorre",
@@ -2814,13 +2893,20 @@
             "pos": "2º",
             "points": 300
           }
-        ]
+        ],
+        "prevPoints": 560
       },
       {
         "name": "Esteban Villalba Layunta",
-        "points": 560,
+        "points": 580,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "21º",
+            "points": 20
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
@@ -2839,7 +2925,8 @@
             "pos": "1º",
             "points": 200
           }
-        ]
+        ],
+        "prevPoints": 560
       },
       {
         "name": "Julio Latorre",
@@ -2882,7 +2969,8 @@
             "pos": "11º",
             "points": 45
           }
-        ]
+        ],
+        "prevPoints": 485
       },
       {
         "name": "Tino Ferrandis",
@@ -2907,13 +2995,20 @@
             "pos": "8º",
             "points": 130
           }
-        ]
+        ],
+        "prevPoints": 320
       },
       {
         "name": "David Chelly",
-        "points": 250,
+        "points": 270,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "27º",
+            "points": 20
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
@@ -2938,13 +3033,20 @@
             "pos": "15º",
             "points": 25
           }
-        ]
+        ],
+        "prevPoints": 250
       },
       {
         "name": "Toni Molina Rochina",
-        "points": 280,
+        "points": 300,
         "club": "Club Squash Valencia",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "21º",
+            "points": 20
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
@@ -2969,7 +3071,8 @@
             "pos": "13º",
             "points": 35
           }
-        ]
+        ],
+        "prevPoints": 300
       },
       {
         "name": "Inda Terol",
@@ -2994,26 +3097,40 @@
             "pos": "7º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 310
       },
       {
         "name": "Ricardo Belda",
-        "points": 50,
+        "points": 70,
         "club": "Club Squash Valencia",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "21º",
+            "points": 20
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
             "pos": "10º",
             "points": 50
           }
-        ]
+        ],
+        "prevPoints": 50
       },
       {
         "name": "Javi Hernández Gil",
-        "points": 280,
+        "points": 300,
         "club": "Club Squash Valencia",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "18º",
+            "points": 20
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -3032,7 +3149,8 @@
             "pos": "5º",
             "points": 90
           }
-        ]
+        ],
+        "prevPoints": 280
       },
       {
         "name": "Manolo Candalija Belmonte",
@@ -3057,7 +3175,8 @@
             "pos": "6º",
             "points": 85
           }
-        ]
+        ],
+        "prevPoints": 290
       },
       {
         "name": "Victor Ferrero",
@@ -3088,13 +3207,20 @@
             "pos": "16º",
             "points": 20
           }
-        ]
+        ],
+        "prevPoints": 185
       },
       {
         "name": "Alvaro Garcia",
-        "points": 310,
+        "points": 350,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "16º",
+            "points": 40
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -3131,13 +3257,20 @@
             "pos": "7º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 310
       },
       {
         "name": "Pablo Aranda Navarro",
-        "points": 275,
+        "points": 295,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "27º",
+            "points": 20
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
@@ -3156,7 +3289,8 @@
             "pos": "12º",
             "points": 40
           }
-        ]
+        ],
+        "prevPoints": 275
       },
       {
         "name": "Miguel Guerrero Moliner",
@@ -3181,13 +3315,20 @@
             "pos": "8º",
             "points": 60
           }
-        ]
+        ],
+        "prevPoints": 215
       },
       {
         "name": "Javier Martos Martínez",
-        "points": 200,
+        "points": 220,
         "club": "Club Squash Valencia",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "29º",
+            "points": 20
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
@@ -3206,7 +3347,8 @@
             "pos": "7º",
             "points": 140
           }
-        ]
+        ],
+        "prevPoints": 200
       },
       {
         "name": "Juan Carlos Sanchez Serrano",
@@ -3226,13 +3368,20 @@
             "pos": "7º",
             "points": 140
           }
-        ]
+        ],
+        "prevPoints": 195
       },
       {
         "name": "Eduardo Kuhnel",
-        "points": 310,
+        "points": 330,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "26º",
+            "points": 20
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -3269,14 +3418,21 @@
             "pos": "8º",
             "points": 60
           }
-        ]
+        ],
+        "prevPoints": 310
       },
       {
         "name": "Félix Sánchez Caparrós",
-        "points": 180,
+        "points": 200,
         "club": "Club Náutico Aguadulce",
         "nationalRank": 105,
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "29º",
+            "points": 20
+          },
           {
             "date": "27-28 Feb 2026",
             "event": "1ª Prueba Autonómica - Olympia (Alcoy)",
@@ -3289,13 +3445,20 @@
             "pos": "5º",
             "points": 90
           }
-        ]
+        ],
+        "prevPoints": 220
       },
       {
         "name": "Lorenzo Sanchez Martinez",
-        "points": 255,
+        "points": 275,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "19º",
+            "points": 20
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -3314,7 +3477,8 @@
             "pos": "3º",
             "points": 100
           }
-        ]
+        ],
+        "prevPoints": 255
       },
       {
         "name": "Jose Bay",
@@ -3333,7 +3497,8 @@
             "pos": "10º",
             "points": 50
           }
-        ]
+        ],
+        "prevPoints": 200
       },
       {
         "name": "Jānis Melderis",
@@ -3352,7 +3517,8 @@
             "pos": "3º",
             "points": 100
           }
-        ]
+        ],
+        "prevPoints": 140
       },
       {
         "name": "Sascha Lichtenstein",
@@ -3365,7 +3531,8 @@
             "pos": "9º",
             "points": 55
           }
-        ]
+        ],
+        "prevPoints": 55
       },
       {
         "name": "Lorenzo Santonja",
@@ -3378,7 +3545,8 @@
             "pos": "9º",
             "points": 110
           }
-        ]
+        ],
+        "prevPoints": 110
       },
       {
         "name": "Vicent Gosàlvez Botella",
@@ -3391,7 +3559,8 @@
             "pos": "3º",
             "points": 100
           }
-        ]
+        ],
+        "prevPoints": 100
       },
       {
         "name": "Nacho Aguayo Pozo",
@@ -3404,7 +3573,8 @@
             "pos": "11º",
             "points": 90
           }
-        ]
+        ],
+        "prevPoints": 90
       },
       {
         "name": "Federico Pérez Galindo",
@@ -3417,7 +3587,8 @@
             "pos": "12º",
             "points": 80
           }
-        ]
+        ],
+        "prevPoints": 80
       },
       {
         "name": "QUIQUE COLOMINA DAROCA",
@@ -3430,7 +3601,8 @@
             "pos": "13º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 70
       },
       {
         "name": "Marko Baietan",
@@ -3443,7 +3615,8 @@
             "pos": "8º",
             "points": 60
           }
-        ]
+        ],
+        "prevPoints": 60
       },
       {
         "name": "Victor Perez Boronat",
@@ -3456,7 +3629,8 @@
             "pos": "8º",
             "points": 60
           }
-        ]
+        ],
+        "prevPoints": 60
       },
       {
         "name": "JAVIER ESCOBAR",
@@ -3469,21 +3643,29 @@
             "pos": "14º",
             "points": 60
           }
-        ]
+        ],
+        "prevPoints": 60
       },
       {
         "name": "Luis Miguel Alba Jimenez",
-        "points": 55,
+        "points": 75,
         "club": "-",
         "nationalRank": 126,
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "17º",
+            "points": 20
+          },
           {
             "date": "27-28 Feb 2026",
             "event": "1ª Prueba Autonómica - Olympia (Alcoy)",
             "pos": "9º",
             "points": 55
           }
-        ]
+        ],
+        "prevPoints": 55
       },
       {
         "name": "José Manuel López Doval",
@@ -3508,7 +3690,8 @@
             "pos": "18º",
             "points": 10
           }
-        ]
+        ],
+        "prevPoints": 55
       },
       {
         "name": "Dani Soriano",
@@ -3533,13 +3716,15 @@
             "pos": "19º",
             "points": 10
           }
-        ]
+        ],
+        "prevPoints": 55
       },
       {
         "name": "Chantal Pitarch",
         "points": 0,
         "club": "-",
-        "realHistory": []
+        "realHistory": [],
+        "prevPoints": 0
       },
       {
         "name": "Jose Leon",
@@ -3552,7 +3737,8 @@
             "pos": "13º",
             "points": 35
           }
-        ]
+        ],
+        "prevPoints": 55
       },
       {
         "name": "Sergio García Bernardo",
@@ -3565,7 +3751,8 @@
             "pos": "10º",
             "points": 50
           }
-        ]
+        ],
+        "prevPoints": 70
       },
       {
         "name": "JORGE QUILES",
@@ -3578,7 +3765,8 @@
             "pos": "15º",
             "points": 50
           }
-        ]
+        ],
+        "prevPoints": 50
       },
       {
         "name": "Eduardo Francisco Kuehnel Pinto",
@@ -3609,7 +3797,8 @@
             "pos": "10º",
             "points": 100
           }
-        ]
+        ],
+        "prevPoints": 150
       },
       {
         "name": "Manuel Fernández de la Parra",
@@ -3622,7 +3811,8 @@
             "pos": "11º",
             "points": 45
           }
-        ]
+        ],
+        "prevPoints": 45
       },
       {
         "name": "Raul Pascual",
@@ -3635,7 +3825,8 @@
             "pos": "12º",
             "points": 40
           }
-        ]
+        ],
+        "prevPoints": 40
       },
       {
         "name": "David Calvo",
@@ -3648,13 +3839,15 @@
             "pos": "12º",
             "points": 40
           }
-        ]
+        ],
+        "prevPoints": 40
       },
       {
         "name": "Jesús Pérez",
         "points": 0,
         "club": "Club d'Esquaix l'Alcúdia",
-        "realHistory": []
+        "realHistory": [],
+        "prevPoints": 0
       },
       {
         "name": "Marco Bozzano",
@@ -3667,7 +3860,8 @@
             "pos": "5º",
             "points": 30
           }
-        ]
+        ],
+        "prevPoints": 30
       },
       {
         "name": "Pep Vicent",
@@ -3680,19 +3874,22 @@
             "pos": "14º",
             "points": 30
           }
-        ]
+        ],
+        "prevPoints": 30
       },
       {
         "name": "Fernando Aguilar",
         "points": 0,
         "club": "-",
-        "realHistory": []
+        "realHistory": [],
+        "prevPoints": 0
       },
       {
         "name": "Ivan Tudela",
         "points": 0,
         "club": "-",
-        "realHistory": []
+        "realHistory": [],
+        "prevPoints": 0
       },
       {
         "name": "Julio García",
@@ -3705,7 +3902,8 @@
             "pos": "15º",
             "points": 25
           }
-        ]
+        ],
+        "prevPoints": 25
       },
       {
         "name": "Cicero Cavati",
@@ -3718,7 +3916,8 @@
             "pos": "15º",
             "points": 25
           }
-        ]
+        ],
+        "prevPoints": 25
       },
       {
         "name": "Rafa Latorre",
@@ -3731,7 +3930,8 @@
             "pos": "16º",
             "points": 20
           }
-        ]
+        ],
+        "prevPoints": 20
       },
       {
         "name": "Carlos Zafra Pastor",
@@ -3750,7 +3950,8 @@
             "pos": "17º",
             "points": 10
           }
-        ]
+        ],
+        "prevPoints": 20
       },
       {
         "name": "Kevin Magee",
@@ -3763,7 +3964,8 @@
             "pos": "19º",
             "points": 10
           }
-        ]
+        ],
+        "prevPoints": 10
       },
       {
         "name": "Gonzalo Requena",
@@ -3776,20 +3978,28 @@
             "pos": "23º",
             "points": 10
           }
-        ]
+        ],
+        "prevPoints": 10
       },
       {
         "name": "Aleksander Sanchez Kuznetsov",
-        "points": 10,
+        "points": 30,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "29º",
+            "points": 20
+          },
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
             "pos": "24º",
             "points": 10
           }
-        ]
+        ],
+        "prevPoints": 10
       },
       {
         "name": "Edu Leiva",
@@ -3802,7 +4012,8 @@
             "pos": "18º",
             "points": 10
           }
-        ]
+        ],
+        "prevPoints": 10
       },
       {
         "name": "David Sanchis Lopez",
@@ -3815,7 +4026,8 @@
             "pos": "19º",
             "points": 10
           }
-        ]
+        ],
+        "prevPoints": 10
       },
       {
         "name": "Jesús Lamas Carreira",
@@ -3828,25 +4040,29 @@
             "pos": "20º",
             "points": 10
           }
-        ]
+        ],
+        "prevPoints": 10
       },
       {
         "name": "Oscar Montoya",
         "points": 0,
         "club": "Cuenca Squash Club",
-        "realHistory": []
+        "realHistory": [],
+        "prevPoints": 0
       },
       {
         "name": "Pepe Pérez",
         "points": 0,
         "club": "-",
-        "realHistory": []
+        "realHistory": [],
+        "prevPoints": 0
       },
       {
         "name": "Juan Hernández",
         "points": 0,
         "club": "-",
-        "realHistory": []
+        "realHistory": [],
+        "prevPoints": 0
       },
       {
         "name": "Luis Marin Ederra",
@@ -3859,115 +4075,189 @@
             "pos": "1º",
             "points": 200
           }
-        ]
+        ],
+        "prevPoints": 200
       },
       {
         "name": "Daniel Miralles",
-        "points": 95,
+        "points": 195,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "10º",
+            "points": 100
+          },
           {
             "date": "30-31 Oct 2026",
             "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
             "pos": "4º",
             "points": 95
           }
-        ]
+        ],
+        "prevPoints": 95
       },
       {
         "name": "Nicolás Correa",
-        "points": 30,
+        "points": 50,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "33º",
+            "points": 20
+          },
           {
             "date": "30-31 Oct 2026",
             "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
             "pos": "14º",
             "points": 30
           }
-        ]
+        ],
+        "prevPoints": 30
+      },
+      {
+        "name": "Iván Gabriel Vergottini",
+        "points": 20,
+        "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "25º",
+            "points": 20
+          }
+        ],
+        "prevPoints": 0
+      },
+      {
+        "name": "Carlos Ruiz",
+        "points": 20,
+        "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "29º",
+            "points": 20
+          }
+        ],
+        "prevPoints": 0
+      },
+      {
+        "name": "Jose Guerrero Aznar",
+        "points": 20,
+        "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "33º",
+            "points": 20
+          }
+        ],
+        "prevPoints": 0
       }
     ],
     "catJun": [
       {
         "name": "Alvaro Garcia",
+        "points": 1550,
+        "club": "-",
+        "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "1º",
+            "points": 600
+          },
+          {
+            "date": "08-09 May 2026",
+            "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
+            "pos": "1º",
+            "points": 200
+          },
+          {
+            "date": "20-21 Mar 2026",
+            "event": "2ª Prueba Autonómica - K7 (Paterna)",
+            "pos": "1º",
+            "points": 200
+          },
+          {
+            "date": "27-28 Feb 2026",
+            "event": "1ª Prueba Autonómica - Olympia (Alcoy)",
+            "pos": "1º",
+            "points": 200
+          },
+          {
+            "date": "29-30 May 2026",
+            "event": "4ª Prueba Autonómica - K7 (Paterna)",
+            "pos": "2º",
+            "points": 150
+          },
+          {
+            "date": "30-31 Oct 2026",
+            "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
+            "pos": "1º",
+            "points": 200
+          }
+        ],
+        "prevPoints": 1550
+      },
+      {
+        "name": "Aleksander Sanchez Kuznetsov",
+        "points": 990,
+        "club": "-",
+        "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "3º",
+            "points": 400
+          },
+          {
+            "date": "08-09 May 2026",
+            "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
+            "pos": "2º",
+            "points": 150
+          },
+          {
+            "date": "20-21 Mar 2026",
+            "event": "2ª Prueba Autonómica - K7 (Paterna)",
+            "pos": "3º",
+            "points": 100
+          },
+          {
+            "date": "27-28 Feb 2026",
+            "event": "1ª Prueba Autonómica - Olympia (Alcoy)",
+            "pos": "2º",
+            "points": 150
+          },
+          {
+            "date": "29-30 May 2026",
+            "event": "4ª Prueba Autonómica - K7 (Paterna)",
+            "pos": "4º",
+            "points": 95
+          },
+          {
+            "date": "30-31 Oct 2026",
+            "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
+            "pos": "4º",
+            "points": 95
+          }
+        ],
+        "prevPoints": 990
+      },
+      {
+        "name": "Eduardo Kuhnel",
         "points": 950,
         "club": "-",
         "realHistory": [
           {
-            "date": "08-09 May 2026",
-            "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
-            "pos": "1º",
-            "points": 200
-          },
-          {
-            "date": "20-21 Mar 2026",
-            "event": "2ª Prueba Autonómica - K7 (Paterna)",
-            "pos": "1º",
-            "points": 200
-          },
-          {
-            "date": "27-28 Feb 2026",
-            "event": "1ª Prueba Autonómica - Olympia (Alcoy)",
-            "pos": "1º",
-            "points": 200
-          },
-          {
-            "date": "29-30 May 2026",
-            "event": "4ª Prueba Autonómica - K7 (Paterna)",
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
             "pos": "2º",
-            "points": 150
+            "points": 500
           },
-          {
-            "date": "30-31 Oct 2026",
-            "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
-            "pos": "1º",
-            "points": 200
-          }
-        ]
-      },
-      {
-        "name": "Aleksander Sanchez Kuznetsov",
-        "points": 590,
-        "club": "-",
-        "realHistory": [
-          {
-            "date": "08-09 May 2026",
-            "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
-            "pos": "2º",
-            "points": 150
-          },
-          {
-            "date": "20-21 Mar 2026",
-            "event": "2ª Prueba Autonómica - K7 (Paterna)",
-            "pos": "3º",
-            "points": 100
-          },
-          {
-            "date": "27-28 Feb 2026",
-            "event": "1ª Prueba Autonómica - Olympia (Alcoy)",
-            "pos": "2º",
-            "points": 150
-          },
-          {
-            "date": "29-30 May 2026",
-            "event": "4ª Prueba Autonómica - K7 (Paterna)",
-            "pos": "4º",
-            "points": 95
-          },
-          {
-            "date": "30-31 Oct 2026",
-            "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
-            "pos": "4º",
-            "points": 95
-          }
-        ]
-      },
-      {
-        "name": "Eduardo Kuhnel",
-        "points": 450,
-        "club": "-",
-        "realHistory": [
           {
             "date": "20-21 Mar 2026",
             "event": "2ª Prueba Autonómica - K7 (Paterna)",
@@ -3986,7 +4276,8 @@
             "pos": "3º",
             "points": 100
           }
-        ]
+        ],
+        "prevPoints": 450
       },
       {
         "name": "DANIEL RUIZ DELGADO",
@@ -4012,7 +4303,8 @@
             "pos": "2º",
             "points": 150
           }
-        ]
+        ],
+        "prevPoints": 850
       },
       {
         "name": "Quique Colomina Daroca",
@@ -4043,13 +4335,20 @@
             "pos": "6º",
             "points": 85
           }
-        ]
+        ],
+        "prevPoints": 715
       },
       {
         "name": "Victor Sanchez Kuznetsov",
-        "points": 425,
+        "points": 765,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "4º",
+            "points": 340
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -4080,7 +4379,8 @@
             "pos": "5º",
             "points": 90
           }
-        ]
+        ],
+        "prevPoints": 665
       },
       {
         "name": "Pep Vicent",
@@ -4099,7 +4399,8 @@
             "pos": "5º",
             "points": 90
           }
-        ]
+        ],
+        "prevPoints": 185
       },
       {
         "name": "Nico Samper",
@@ -4118,7 +4419,8 @@
             "pos": "7º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 155
       },
       {
         "name": "Veronika Mazur",
@@ -4137,7 +4439,8 @@
             "pos": "6º",
             "points": 85
           }
-        ]
+        ],
+        "prevPoints": 135
       },
       {
         "name": "IRUNE CLEMENTE RODRIGUEZ",
@@ -4150,13 +4453,20 @@
             "pos": "5º",
             "points": 90
           }
-        ]
+        ],
+        "prevPoints": 90
       },
       {
         "name": "Matías Correa Subiabre",
-        "points": 175,
+        "points": 415,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "5º",
+            "points": 240
+          },
           {
             "date": "08-09 May 2026",
             "event": "3ª Prueba Autonómica - Tenisquash (Alzira)",
@@ -4175,7 +4485,8 @@
             "pos": "8º",
             "points": 60
           }
-        ]
+        ],
+        "prevPoints": 175
       },
       {
         "name": "ÁLVARO SICILIA MARTINEZ",
@@ -4188,7 +4499,8 @@
             "pos": "6º",
             "points": 85
           }
-        ]
+        ],
+        "prevPoints": 85
       },
       {
         "name": "Nico Miró Lara",
@@ -4201,7 +4513,8 @@
             "pos": "7º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 70
       },
       {
         "name": "Miguel Payá",
@@ -4214,7 +4527,8 @@
             "pos": "8º",
             "points": 60
           }
-        ]
+        ],
+        "prevPoints": 60
       },
       {
         "name": "GERMAN GOMEZ",
@@ -4227,7 +4541,8 @@
             "pos": "8º",
             "points": 60
           }
-        ]
+        ],
+        "prevPoints": 60
       },
       {
         "name": "Thiago Albert",
@@ -4240,7 +4555,8 @@
             "pos": "9º",
             "points": 55
           }
-        ]
+        ],
+        "prevPoints": 55
       },
       {
         "name": "Guillem Marí",
@@ -4253,20 +4569,28 @@
             "pos": "9º",
             "points": 55
           }
-        ]
+        ],
+        "prevPoints": 55
       },
       {
         "name": "Lara Kalaji",
-        "points": 70,
+        "points": 270,
         "club": "-",
         "realHistory": [
+          {
+            "date": "27-28 Nov 2026",
+            "event": "Campeonato Absoluto CV - Olympia (Alboraia)",
+            "pos": "6º",
+            "points": 200
+          },
           {
             "date": "30-31 Oct 2026",
             "event": "5ª Prueba Autonómica - Tenisquash (Alzira)",
             "pos": "7º",
             "points": 70
           }
-        ]
+        ],
+        "prevPoints": 70
       }
     ]
   }
